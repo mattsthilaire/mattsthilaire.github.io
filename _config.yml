@@ -1,1 +1,9 @@
 title: Bombastic Mediocrity
+description: Yet Another Tech Person Blog...God help us.
+author: Matt St. Hilaire
+
+theme: minima
+
+header_pages:
+  - about.md
+  - posts.md
